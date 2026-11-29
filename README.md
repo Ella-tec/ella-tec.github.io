@@ -1,11 +1,11 @@
-<p align="center">
+﻿<p align="center">
   <strong>FINOVA</strong><br />
-  AI-Powered Accounting · ERP · Audit · Analytics
+  AI-Powered Accounting Â· ERP Â· Audit Â· Analytics
 </p>
 
 <p align="center">
-  Built by <strong>Eliyas Eshtea</strong> — Business Analyst · Software Engineer · CPA Candidate<br />
-  <em>Kansas City, MO · Business · Technology · Innovation</em>
+  Built by <strong>Eliyas Eshtea</strong> â€” Business Analyst Â· Software Engineer Â· CPA Candidate<br />
+  <em>Kansas City, MO Â· Business Â· Technology Â· Innovation</em>
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@
 
 Kansas City professional with a background in **accounting, auditing, and technology**. Software Engineer Intern & Solution Analyst (ISACA AI) at **i.c.stars**, FIFA World Cup 2026 volunteer, and CPA candidate.
 
-> *“Innovation is the intersection of expertise, curiosity, and purposeful action.”*
+> *â€œInnovation is the intersection of expertise, curiosity, and purposeful action.â€*
 
 | Focus | |
 |-------|--|
@@ -28,7 +28,7 @@ Kansas City professional with a background in **accounting, auditing, and techno
 | Practical builder | From fiber / CCTV systems to full-stack apps and AI-assisted platforms |
 | Business mindset | Reliable solutions, clear communication, Agile delivery, real-world impact |
 
-**Open to:** Business Analyst · Software Engineer · Audit Technology · Data & Analytics · CPA-track roles.
+**Open to:** Business Analyst Â· Software Engineer Â· Audit Technology Â· Data & Analytics Â· CPA-track roles.
 
 ---
 
@@ -60,7 +60,7 @@ npm run db:seed
 npm run dev
 ```
 
-Open **http://localhost:3000**
+Open **https://finova.business**
 
 ### Demo logins
 
@@ -74,17 +74,17 @@ Open **http://localhost:3000**
 
 ---
 
-## Financial Statements — full process
+## Financial Statements â€” full process
 
 Separate tabs (not trial balance only):
 
 | Tab | Actions |
 |-----|---------|
-| **Trial Balance** | Upload CSV · Load sample · Edit · Save · Download |
-| **Journal Entries** | Review sample adjusting/closing JEs · Download |
-| **Income Statement** | Generate / View · Download CSV |
-| **Balance Sheet** | Generate / View · Download CSV |
-| **Cash Flow** | Generate / View · Download CSV |
+| **Trial Balance** | Upload CSV Â· Load sample Â· Edit Â· Save Â· Download |
+| **Journal Entries** | Review sample adjusting/closing JEs Â· Download |
+| **Income Statement** | Generate / View Â· Download CSV |
+| **Balance Sheet** | Generate / View Â· Download CSV |
+| **Cash Flow** | Generate / View Â· Download CSV |
 
 Path: `/dashboard/reporting/statements`
 
@@ -92,9 +92,9 @@ Path: `/dashboard/reporting/statements`
 
 ## Sample Library
 
-- **Company dropdown** (ACME, NEXUS, PULSE, …) instead of a long row of pills
-- Quick filters: Trial Balance · Journal Entry · Balance Sheet · Income Statement · Cash Flow · AR/AP Aging · Bank Rec
-- Per file: **Preview / Review · Copy · Download**
+- **Company dropdown** (ACME, NEXUS, PULSE, â€¦) instead of a long row of pills
+- Quick filters: Trial Balance Â· Journal Entry Â· Balance Sheet Â· Income Statement Â· Cash Flow Â· AR/AP Aging Â· Bank Rec
+- Per file: **Preview / Review Â· Copy Â· Download**
 
 Path: `/dashboard/samples`
 
@@ -102,41 +102,41 @@ Path: `/dashboard/samples`
 
 ## Main modules
 
-Dashboard · Documents · Sample Library · File Sanitizer · Bank Rec · Financial Statements · Month-End Close · Consolidation · Entities · Market Pulse · Audit / PBC · Client Portal · AI Assistant · Users · Learning · Administration
+Dashboard Â· Documents Â· Sample Library Â· File Sanitizer Â· Bank Rec Â· Financial Statements Â· Month-End Close Â· Consolidation Â· Entities Â· Market Pulse Â· Audit / PBC Â· Client Portal Â· AI Assistant Â· Users Â· Learning Â· Administration
 
 ---
 
 ## Stack
 
-**Next.js 15 · TypeScript · Tailwind · Prisma · SQLite (demo) · NextAuth** (Credentials + optional Microsoft Entra ID)
+**Next.js 15 Â· TypeScript Â· Tailwind Â· Prisma Â· SQLite (demo) Â· NextAuth** (Credentials + optional Microsoft Entra ID)
 
 ---
 
 ## Skills (Eliyas)
 
-`Python` `JavaScript` `TypeScript` `SQL` `React` `Next.js` `Node.js` `PostgreSQL` `Prisma` `Docker` `Git` · Business Analysis · Agile · Audit & Compliance · Financial Reporting · Networking · CCTV · Cybersecurity
+`Python` `JavaScript` `TypeScript` `SQL` `React` `Next.js` `Node.js` `PostgreSQL` `Prisma` `Docker` `Git` Â· Business Analysis Â· Agile Â· Audit & Compliance Â· Financial Reporting Â· Networking Â· CCTV Â· Cybersecurity
 
 ---
 
 ## Experience highlights
 
-- Software Engineer Intern & Solution Analyst — i.c.stars (ISACA AI)
+- Software Engineer Intern & Solution Analyst â€” i.c.stars (ISACA AI)
 - FIFA World Cup 2026 Volunteer
-- Internal Field Auditor — Q-Pharma
-- Cage Auditor — Ameristar Casino Hotel
-- Junior Staff Auditor / Accountant — CMA CPA Group
-- Fiber Optic Technician · Lead Satellite & Security Systems (Ethiopia)
+- Internal Field Auditor â€” Q-Pharma
+- Cage Auditor â€” Ameristar Casino Hotel
+- Junior Staff Auditor / Accountant â€” CMA CPA Group
+- Fiber Optic Technician Â· Lead Satellite & Security Systems (Ethiopia)
 
 ---
 
 ## Education
 
-- Per Scholas — IT Support & Data Center Technician (in progress)
-- Goodwill Artemis Institute — Mini-Bridge to Technology
-- ALX (Holberton) — Software Engineering
-- National College, Addis Ababa — B.A. Accounting & Finance
+- Per Scholas â€” IT Support & Data Center Technician (in progress)
+- Goodwill Artemis Institute â€” Mini-Bridge to Technology
+- ALX (Holberton) â€” Software Engineering
+- National College, Addis Ababa â€” B.A. Accounting & Finance
 
-Certifications: MedCerts CSS · Project Management · OSHA 10 · Google AI Essentials · Cisco · IT Support Specialist
+Certifications: MedCerts CSS Â· Project Management Â· OSHA 10 Â· Google AI Essentials Â· Cisco Â· IT Support Specialist
 
 ---
 
@@ -150,3 +150,4 @@ Certifications: MedCerts CSS · Project Management · OSHA 10 · Google AI Essen
 | Location | Kansas City, MO |
 
 <p align="center"><em>Built with intention.</em></p>
+
